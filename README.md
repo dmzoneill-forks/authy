@@ -34,6 +34,8 @@ go install github.com/alexzorin/authy/...@latest
 
 **To use it:**
 
+> **Note:** Make sure your system time is synchronized with an NTP server before running the export. TOTP codes are time-sensitive, and clock drift can cause authentication failures.
+
 1. Run `authy-export`
 2. The program will prompt you for your phone number country code (e.g. 1 for United States) and your phone number. This is the number that you used to register your Authy account originally.
 3. If the program identifies an existing Authy account, it will send a device registration request using the `push` method. This will send a push notification to your existing Authy apps (be it on Android, iOS, Desktop or Chrome), and you will need to respond that from your other app(s).
